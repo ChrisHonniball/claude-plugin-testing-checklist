@@ -1,0 +1,14 @@
+{
+  "name": "chrishonniball",
+  "description": "Claude plugins by Chris Honniball",
+  "owner": {
+    "name": "Chris Honniball"
+  },
+  "plugins": [
+    {
+      "name": "testing-checklist",
+      "source": "./plugins/testing-checklist",
+      "description": "Interactive pass/fail testing checklists for any change or PR"
+    }
+  ]
+}
