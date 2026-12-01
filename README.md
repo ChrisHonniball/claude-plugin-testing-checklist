@@ -1,3 +1,9 @@
+# Moved
+
+This plugin now lives in [ChrisHonniball/claude-plugins](https://github.com/ChrisHonniball/claude-plugins), the single marketplace for all of Chris's Claude plugins, at `plugins/testing-checklist/`. This repo is archived and kept only for its history.
+
+---
+
 # Testing checklist plugin for Claude
 
 A Claude plugin that turns "let's test this" into an interactive, nested pass/fail checklist for anything from a one-line fix to a full PR, in any project.
